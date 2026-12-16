@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+ANSWERS_FOR_LMS.json
+run_queries.py
+build_notebook.py
+ref_*.ipynb
+Project_SQL_Ivanov.ipynb
+Project_SQL_template.ipynb
